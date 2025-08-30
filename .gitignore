@@ -1,0 +1,61 @@
+# Виртуальные окружения — САМОЕ ГЛАВНОЕ!
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Файлы кэша Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Распространяемые пакеты и сборки
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Установочные пакеты
+pip-delete-this-directory.txt
+
+# Файлы окружения (никогда не коммитьте секреты!)
+.env
+.secrets
+.env.local
+.env.production
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Файлы редакторов/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Файлы операционных систем
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook (опционально)
+.ipynb_checkpoints/
+
+# Файлы тестирования (например, для pytest)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Файлы логирования
+*.log
+logs/
